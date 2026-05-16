@@ -1,0 +1,8 @@
+# CSC111 Winter 2026 Project 2: Required Python libraries.
+
+# Testing and code checking
+python-ta
+
+# Graphics and data visualization
+plotly
+
